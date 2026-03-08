@@ -1,0 +1,33 @@
+[
+  {
+    "question": "Who fixed bugs?",
+    "matched_entities": [
+      "Bug",
+      "Fix Authentication Bug"
+    ],
+    "matched_claims": 4,
+    "confidence": 0.95,
+    "sources": [
+      "github_comment_101",
+      "github_issue_1"
+    ]
+  },
+  {
+    "question": "What are the main features discussed?",
+    "matched_entities": [
+      "Feature"
+    ],
+    "matched_claims": 1,
+    "confidence": 0.95,
+    "sources": [
+      "github_issue_2"
+    ]
+  },
+  {
+    "question": "Who are the key contributors?",
+    "matched_entities": [],
+    "matched_claims": 0,
+    "confidence": 0.0,
+    "sources": []
+  }
+]

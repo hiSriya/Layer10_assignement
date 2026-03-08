@@ -1,0 +1,349 @@
+{
+  "entities": {
+    "issue_1": {
+      "entity_id": "issue_1",
+      "entity_type": "issue",
+      "name": "Fix Authentication Bug",
+      "aliases": [],
+      "attributes": {
+        "description": "Users cannot log in with SSO",
+        "state": "closed",
+        "comments_count": 5,
+        "labels": [
+          "bug",
+          "authentication"
+        ]
+      },
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.107853",
+      "updated_at": "2026-03-08 18:12:59.107855",
+      "is_canonical": true,
+      "version": 1
+    },
+    "person_alice": {
+      "entity_id": "person_alice",
+      "entity_type": "person",
+      "name": "Alice",
+      "aliases": [
+        "Alice"
+      ],
+      "attributes": {},
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.107871",
+      "updated_at": "2026-03-08 18:12:59.107872",
+      "is_canonical": true,
+      "version": 1
+    },
+    "label_bug": {
+      "entity_id": "label_bug",
+      "entity_type": "label",
+      "name": "Bug",
+      "aliases": [],
+      "attributes": {},
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.107949",
+      "updated_at": "2026-03-08 18:12:59.107951",
+      "is_canonical": true,
+      "version": 1
+    },
+    "label_authentication": {
+      "entity_id": "label_authentication",
+      "entity_type": "label",
+      "name": "Authentication",
+      "aliases": [],
+      "attributes": {},
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.107973",
+      "updated_at": "2026-03-08 18:12:59.107975",
+      "is_canonical": true,
+      "version": 1
+    },
+    "issue_2": {
+      "entity_id": "issue_2",
+      "entity_type": "issue",
+      "name": "Add Dark Mode Support",
+      "aliases": [],
+      "attributes": {
+        "description": "Implement dark mode for the UI",
+        "state": "open",
+        "comments_count": 12,
+        "labels": [
+          "feature",
+          "ui"
+        ]
+      },
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.108194",
+      "updated_at": "2026-03-08 18:12:59.108196",
+      "is_canonical": true,
+      "version": 1
+    },
+    "person_bob": {
+      "entity_id": "person_bob",
+      "entity_type": "person",
+      "name": "Bob",
+      "aliases": [
+        "Bob"
+      ],
+      "attributes": {},
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.108204",
+      "updated_at": "2026-03-08 18:12:59.108206",
+      "is_canonical": true,
+      "version": 1
+    },
+    "label_feature": {
+      "entity_id": "label_feature",
+      "entity_type": "label",
+      "name": "Feature",
+      "aliases": [],
+      "attributes": {},
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.108353",
+      "updated_at": "2026-03-08 18:12:59.108354",
+      "is_canonical": true,
+      "version": 1
+    },
+    "label_ui": {
+      "entity_id": "label_ui",
+      "entity_type": "label",
+      "name": "Ui",
+      "aliases": [],
+      "attributes": {},
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.108371",
+      "updated_at": "2026-03-08 18:12:59.108373",
+      "is_canonical": true,
+      "version": 1
+    },
+    "person_charlie": {
+      "entity_id": "person_charlie",
+      "entity_type": "person",
+      "name": "Charlie",
+      "aliases": [
+        "Charlie"
+      ],
+      "attributes": {},
+      "canonical_id": null,
+      "merged_ids": [],
+      "created_at": "2026-03-08 18:12:59.108412",
+      "updated_at": "2026-03-08 18:12:59.108413",
+      "is_canonical": true,
+      "version": 1
+    }
+  },
+  "claims": {
+    "e445f7c2438e": {
+      "claim_id": "e445f7c2438e",
+      "subject_id": "person_alice",
+      "predicate": "author_of",
+      "object_id": "issue_1",
+      "evidence": [
+        {
+          "source_id": "github_issue_1",
+          "source_type": "github_issue",
+          "excerpt": "Fix authentication bug",
+          "url": "https://github.com/example/repo/issues/1",
+          "offset_start": 0,
+          "offset_end": 22,
+          "timestamp": "2024-01-01 10:00:00+00:00",
+          "extracted_at": "2026-03-08 18:12:59.107831",
+          "line_number": null,
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "claim_text": "alice authored issue #1",
+      "created_at": "2026-03-08 18:12:59.107931",
+      "valid_from": "2026-03-08 18:12:59.107933",
+      "valid_until": null,
+      "is_current": true,
+      "superseded_by": null,
+      "version": 1
+    },
+    "2cc1e623c4b6": {
+      "claim_id": "2cc1e623c4b6",
+      "subject_id": "issue_1",
+      "predicate": "assigned_label",
+      "object_id": "label_bug",
+      "evidence": [
+        {
+          "source_id": "github_issue_1",
+          "source_type": "github_issue",
+          "excerpt": "Fix authentication bug",
+          "url": "https://github.com/example/repo/issues/1",
+          "offset_start": 0,
+          "offset_end": 22,
+          "timestamp": "2024-01-01 10:00:00+00:00",
+          "extracted_at": "2026-03-08 18:12:59.107831",
+          "line_number": null,
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "claim_text": null,
+      "created_at": "2026-03-08 18:12:59.107964",
+      "valid_from": "2026-03-08 18:12:59.107965",
+      "valid_until": null,
+      "is_current": true,
+      "superseded_by": null,
+      "version": 1
+    },
+    "2aedff78d0c7": {
+      "claim_id": "2aedff78d0c7",
+      "subject_id": "issue_1",
+      "predicate": "assigned_label",
+      "object_id": "label_authentication",
+      "evidence": [
+        {
+          "source_id": "github_issue_1",
+          "source_type": "github_issue",
+          "excerpt": "Fix authentication bug",
+          "url": "https://github.com/example/repo/issues/1",
+          "offset_start": 0,
+          "offset_end": 22,
+          "timestamp": "2024-01-01 10:00:00+00:00",
+          "extracted_at": "2026-03-08 18:12:59.107831",
+          "line_number": null,
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "claim_text": null,
+      "created_at": "2026-03-08 18:12:59.107984",
+      "valid_from": "2026-03-08 18:12:59.107986",
+      "valid_until": null,
+      "is_current": true,
+      "superseded_by": null,
+      "version": 1
+    },
+    "89f8ae153aaa": {
+      "claim_id": "89f8ae153aaa",
+      "subject_id": "person_bob",
+      "predicate": "author_of",
+      "object_id": "issue_2",
+      "evidence": [
+        {
+          "source_id": "github_issue_2",
+          "source_type": "github_issue",
+          "excerpt": "Add dark mode support",
+          "url": "https://github.com/example/repo/issues/2",
+          "offset_start": 0,
+          "offset_end": 21,
+          "timestamp": "2024-01-02 11:00:00+00:00",
+          "extracted_at": "2026-03-08 18:12:59.108174",
+          "line_number": null,
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "claim_text": "bob authored issue #2",
+      "created_at": "2026-03-08 18:12:59.108218",
+      "valid_from": "2026-03-08 18:12:59.108220",
+      "valid_until": null,
+      "is_current": true,
+      "superseded_by": null,
+      "version": 1
+    },
+    "cceac7119cc2": {
+      "claim_id": "cceac7119cc2",
+      "subject_id": "issue_2",
+      "predicate": "assigned_label",
+      "object_id": "label_feature",
+      "evidence": [
+        {
+          "source_id": "github_issue_2",
+          "source_type": "github_issue",
+          "excerpt": "Add dark mode support",
+          "url": "https://github.com/example/repo/issues/2",
+          "offset_start": 0,
+          "offset_end": 21,
+          "timestamp": "2024-01-02 11:00:00+00:00",
+          "extracted_at": "2026-03-08 18:12:59.108174",
+          "line_number": null,
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "claim_text": null,
+      "created_at": "2026-03-08 18:12:59.108364",
+      "valid_from": "2026-03-08 18:12:59.108366",
+      "valid_until": null,
+      "is_current": true,
+      "superseded_by": null,
+      "version": 1
+    },
+    "74f2b69ae4c2": {
+      "claim_id": "74f2b69ae4c2",
+      "subject_id": "issue_2",
+      "predicate": "assigned_label",
+      "object_id": "label_ui",
+      "evidence": [
+        {
+          "source_id": "github_issue_2",
+          "source_type": "github_issue",
+          "excerpt": "Add dark mode support",
+          "url": "https://github.com/example/repo/issues/2",
+          "offset_start": 0,
+          "offset_end": 21,
+          "timestamp": "2024-01-02 11:00:00+00:00",
+          "extracted_at": "2026-03-08 18:12:59.108174",
+          "line_number": null,
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 0.95,
+      "claim_text": null,
+      "created_at": "2026-03-08 18:12:59.108383",
+      "valid_from": "2026-03-08 18:12:59.108384",
+      "valid_until": null,
+      "is_current": true,
+      "superseded_by": null,
+      "version": 1
+    },
+    "fd0b00005b6d": {
+      "claim_id": "fd0b00005b6d",
+      "subject_id": "person_charlie",
+      "predicate": "mentioned_in",
+      "object_id": "issue_1",
+      "evidence": [
+        {
+          "source_id": "github_comment_101",
+          "source_type": "github_comment",
+          "excerpt": "I can confirm this issue on Windows",
+          "url": "https://github.com/example/repo/issues/1#issuecomment-101",
+          "offset_start": 0,
+          "offset_end": 35,
+          "timestamp": "2024-01-02 12:00:00+00:00",
+          "extracted_at": "2026-03-08 18:12:59.108404",
+          "line_number": null,
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 0.9,
+      "claim_text": null,
+      "created_at": "2026-03-08 18:12:59.108426",
+      "valid_from": "2026-03-08 18:12:59.108428",
+      "valid_until": null,
+      "is_current": true,
+      "superseded_by": null,
+      "version": 1
+    }
+  },
+  "metadata": {
+    "created_at": "2026-03-08T18:12:59.113982",
+    "last_updated": "2026-03-08T18:12:59.113989",
+    "extraction_version": "1.0",
+    "ontology_version": "1.0",
+    "corpus_name": "github",
+    "total_evidence_items": 0
+  }
+}
