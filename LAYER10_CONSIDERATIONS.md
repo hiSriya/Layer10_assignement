@@ -1,4 +1,4 @@
-# Layer10 Considerations - Adapting to Production Environment
+# Adapting to Production Environment
 
 ## Executive Summary
 
